@@ -1,0 +1,1 @@
+key point is outer() function modify inner() function and return decorated inner() function
